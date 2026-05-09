@@ -1,0 +1,2 @@
+porque es importante que los proyectos de sofware matengan un registro de cambios
+usando herramientas como GIT

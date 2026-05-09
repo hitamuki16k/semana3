@@ -1,0 +1,4 @@
+repositorio: un respositorio es un lugar donde podemos compartir codigo con 
+la comunidad y podemos trabajar de modo colaborativo entre muchas personas.
+commit: es la fotografia o guardar de un archivo.
+push: es un comando que usamos para subir a nuestro repositorio.
